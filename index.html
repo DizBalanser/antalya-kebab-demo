@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Antalya Kebab · Budapest, Szent István körút 22</title>
+  <meta name="description" content="Autentikus török gyros, dürüm, falafel és friss sültek a Nyugatinál — Szent István körút 22, Budapest. Rendelés Wolton vagy személyes átvétel." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Antalya Kebab · Budapest, Szent István körút 22" />
+  <meta property="og:description" content="Friss csirke gyros, dürüm, falafel tál és tradicionális török desszertek a Nyugati közelében. TR / HU / EN menü + Wolt rendelés." />
+  <meta property="og:image" content="https://dizbalanser.github.io/antalya-kebab-demo/assets/hero-kebab.webp" />
+  <meta property="og:url" content="https://dizbalanser.github.io/antalya-kebab-demo/" />
+  <meta name="theme-color" content="#0E0C0A" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=1" />
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Antalya Kebab Home">
+        <span class="brand-crest" aria-hidden="true">A</span>
+        <span class="brand-text">
+          <strong>ANTALYA</strong>
+          <small>KEBAB · BUDAPEST</small>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#menu" data-i18n="nav_menu">Étlap</a>
+        <a href="#about" data-i18n="nav_about">Rólunk</a>
+        <a href="#delivery" data-i18n="nav_delivery">Rendelés</a>
+        <a href="#visit" data-i18n="nav_visit">Kapcsolat</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language selector">
+          <button type="button" class="lang-btn is-active" data-lang="hu" aria-pressed="true">HU</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          <button type="button" class="lang-btn" data-lang="tr" aria-pressed="false">TR</button>
+        </div>
+        <button type="button" class="menu-toggle" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <a href="#menu" class="drawer-link" data-i18n="nav_menu">Étlap</a>
+      <a href="#about" class="drawer-link" data-i18n="nav_about">Rólunk</a>
+      <a href="#delivery" class="drawer-link" data-i18n="nav_delivery">Rendelés</a>
+      <a href="#visit" class="drawer-link" data-i18n="nav_visit">Kapcsolat</a>
+      <a href="tel:+36304989223" class="drawer-call">+36 30 498 9223</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow-row">
+            <span class="eyebrow" data-i18n="hero_eyebrow">BUDAPEST · SZENT ISTVÁN KÖRÚT 22</span>
+            <span class="status-pill"><span class="dot"></span><span data-i18n="hero_badge">Nyugati · 2 perc séta</span></span>
+          </div>
+          <h1 class="hero-title">
+            <span data-i18n="hero_title_1">Török ízek,</span>
+            <em data-i18n="hero_title_2">frissen vágva.</em>
+          </h1>
+          <p class="hero-lead" data-i18n="hero_lead">
+            Szaftos csirke gyros pitában vagy dürümben, ropogós házi falafel és tradicionális török desszertek a Nagykörút szívében.
+          </p>
+          <div class="hero-cta-row">
+            <a href="#menu" class="btn btn-primary" data-i18n="cta_menu">Étlap megtekintése</a>
+            <a href="#delivery" class="btn btn-ghost" data-i18n="cta_wolt">Rendelés Wolton</a>
+          </div>
+          <div class="hero-stats" aria-label="Highlights">
+            <div class="stat-cell">
+              <strong>4.5★</strong>
+              <span data-i18n="stat_rating">Vendégértékelés</span>
+            </div>
+            <div class="stat-cell">
+              <strong>100% Halal</strong>
+              <span data-i18n="stat_halal">Válogatott alapanyagok</span>
+            </div>
+            <div class="stat-cell">
+              <strong>2 090 Ft+</strong>
+              <span data-i18n="stat_price">Pita &amp; Dürüm menü</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-frame card-tilt">
+            <img src="assets/hero-kebab.webp" alt="Antalya Kebab friss török grill válogatás" width="900" height="600" decoding="async" />
+            <div class="hero-float-card">
+              <span class="emerald-tag" data-i18n="hero_tag">Mindennap frissen</span>
+              <p data-i18n="hero_float_text">Helyben fogyasztás · Elvitel · Wolt</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-story reveal">
+          <span class="section-label" data-i18n="about_label">ANTALYA KONYHÁJA</span>
+          <h2 class="section-title">
+            <span data-i18n="about_title_1">Hagyományos recept,</span>
+            <em data-i18n="about_title_2">gyors kiszolgálás.</em>
+          </h2>
+          <p data-i18n="about_p1">
+            A Szent István körúton, két percre a Nyugati pályaudvartól minden nap frissen fűszerezett húsból, roppanós zöldségekkel és házi szószokkal készítjük a klasszikus török fogásokat.
+          </p>
+          <p data-i18n="about_p2">
+            Legyen szó gyors ebédről munka között, kiadós gyros tálról vagy esti desszertről, nálunk mindig melegen és bőséges adaggal várunk.
+          </p>
+        </div>
+
+        <div class="pillars-grid reveal">
+          <article class="pillar-card card-tilt">
+            <span class="pillar-num">01</span>
+            <h3 data-i18n="pillar_1_t">Friss fűszerezés</h3>
+            <p data-i18n="pillar_1_d">Naponta pácolt csirkehús, meleg pita és friss tortilla lap.</p>
+          </article>
+          <article class="pillar-card card-tilt">
+            <span class="pillar-num">02</span>
+            <h3 data-i18n="pillar_2_t">Házi szószok</h3>
+            <p data-i18n="pillar_2_d">Krémes fokhagymás joghurtszósz és karakteres csípős szósz.</p>
+          </article>
+          <article class="pillar-card card-tilt">
+            <span class="pillar-num">03</span>
+            <h3 data-i18n="pillar_3_t">Nyugati · 2 perc</h3>
+            <p data-i18n="pillar_3_d">Gyors személyes átvétel pultnál vagy kiszállítás a Wolton.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section menu-section" id="menu">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-label" data-i18n="menu_label">KÍNÁLATUNK</span>
+            <h2 class="section-title">
+              <span data-i18n="menu_title_1">Friss ételek</span>
+              <em data-i18n="menu_title_2">&amp; árak</em>
+            </h2>
+          </div>
+          <p class="demo-notice" data-i18n="demo_notice">
+            Demo előnézet — a végleges verzióra közvetlenül az Antalya Kebab helyszíni ételfotói kerülnek fel.
+          </p>
+        </div>
+
+        <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+          <button type="button" class="tab-btn is-active" data-cat="all" role="tab" aria-selected="true" data-i18n="tab_all">Összes</button>
+          <button type="button" class="tab-btn" data-cat="wraps" role="tab" aria-selected="false" data-i18n="tab_wraps">Gyros &amp; Dürüm</button>
+          <button type="button" class="tab-btn" data-cat="platters" role="tab" aria-selected="false" data-i18n="tab_platters">Tálak &amp; Falafel</button>
+          <button type="button" class="tab-btn" data-cat="desserts" role="tab" aria-selected="false" data-i18n="tab_desserts">Desszertek &amp; Italok</button>
+        </div>
+
+        <div class="menu-grid" id="menuGrid"></div>
+      </div>
+    </section>
+
+    <section class="section delivery-section" id="delivery">
+      <div class="container delivery-grid">
+        <div class="delivery-card delivery-wolt reveal card-tilt">
+          <span class="emerald-tag" data-i18n="deliv_wolt_tag">Kiszállítás házhoz</span>
+          <h3 data-i18n="deliv_wolt_t">Rendelj kényelmesen Wolton</h3>
+          <p data-i18n="deliv_wolt_d">Közvetlen belvárosi kiszállítás a VI., VII. és XIII. kerületbe frissen csomagolva.</p>
+          <a href="https://wolt.com/hu/hun/budapest/restaurant/antalya-kebab" target="_blank" rel="noopener" class="btn btn-primary" id="woltLink" data-i18n="deliv_wolt_btn">Megnyitás Wolton</a>
+        </div>
+
+        <div class="delivery-card delivery-pickup reveal card-tilt">
+          <span class="saffron-tag" data-i18n="deliv_pick_tag">Közvetlen átvétel</span>
+          <h3 data-i18n="deliv_pick_t">Gyere be a Szent István körútra</h3>
+          <p data-i18n="deliv_pick_d">Gyors kiszolgálás közvetlenül a pultnál, nulla kiszállítási díjjal.</p>
+          <div class="pickup-actions">
+            <a href="tel:+36304989223" class="btn btn-ghost" data-i18n="deliv_call_btn">Hívás most</a>
+            <a href="#visit" class="btn btn-ghost" data-i18n="deliv_map_btn">Útvonal</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section visit-section" id="visit">
+      <div class="container visit-grid">
+        <div class="visit-info reveal">
+          <span class="section-label" data-i18n="visit_label">TALÁLJ MEG MINKET</span>
+          <h2 class="section-title">
+            <span data-i18n="visit_title_1">Szent István</span>
+            <em data-i18n="visit_title_2">körút 22.</em>
+          </h2>
+          <div class="contact-list">
+            <div class="contact-item">
+              <span class="contact-k" data-i18n="c_addr_k">Cím</span>
+              <span class="contact-v">1137 Budapest, Szent István körút 22.</span>
+            </div>
+            <div class="contact-item">
+              <span class="contact-k" data-i18n="c_phone_k">Telefon</span>
+              <a class="contact-v contact-link" href="tel:+36304989223">+36 30 498 9223</a>
+            </div>
+            <div class="contact-item">
+              <span class="contact-k" data-i18n="c_email_k">Email</span>
+              <a class="contact-v contact-link" href="mailto:atesadilbp@hotmail.com">atesadilbp@hotmail.com</a>
+            </div>
+            <div class="contact-item">
+              <span class="contact-k" data-i18n="c_hours_k">Elérhetőség</span>
+              <span class="contact-v" data-i18n="c_hours_v">Hétfő – Vasárnap · Helyben &amp; Wolt</span>
+            </div>
+          </div>
+          <a href="https://maps.google.com/?q=Antalya+Kebab+Szent+Istvan+korut+22+Budapest" target="_blank" rel="noopener" class="btn btn-primary" data-i18n="visit_gmaps_btn">Megnyitás Google Térképen</a>
+        </div>
+
+        <div class="map-frame reveal">
+          <iframe
+            title="Antalya Kebab Budapest map"
+            src="https://maps.google.com/maps?q=Antalya%20Kebab%20Szent%20Istvan%20korut%2022%20Budapest&t=&z=16&ie=UTF8&iwloc=&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>ANTALYA KEBAB</strong>
+        <span>1137 Budapest, Szent István körút 22.</span>
+      </div>
+      <p class="footer-note" data-i18n="footer_note">Mobilbarát weboldal előnézet · Készült Budapesten</p>
+    </div>
+  </footer>
+
+  <nav class="mobile-dock" aria-label="Quick mobile actions">
+    <a href="tel:+36304989223" class="dock-btn" data-i18n="dock_call">Hívás</a>
+    <a href="#menu" class="dock-btn dock-accent" data-i18n="dock_menu">Étlap</a>
+    <a href="#delivery" class="dock-btn" id="dockWolt" data-i18n="dock_wolt">Wolt</a>
+  </nav>
+
+  <div class="modal-backdrop" id="itemModal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+      <span class="saffron-tag" id="modalCat">Gyros</span>
+      <h3 id="modalTitle">Csirke gyros pita</h3>
+      <p class="modal-price" id="modalPrice">2 190 Ft</p>
+      <p class="modal-desc" id="modalDesc"></p>
+      <div class="modal-actions">
+        <a href="https://wolt.com/hu/hun/budapest/restaurant/antalya-kebab" target="_blank" rel="noopener" class="btn btn-primary" id="modalWolt" data-i18n="deliv_wolt_btn">Megnyitás Wolton</a>
+        <a href="tel:+36304989223" class="btn btn-ghost" data-i18n="deliv_call_btn">Hívás most</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="site.js?v=1"></script>
+</body>
+</html>
