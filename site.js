@@ -386,6 +386,8 @@ function applyLanguage(lang) {
 
   const woltHref = getWoltUrl(lang);
   document.getElementById("woltLink").href = woltHref;
+  document.getElementById("heroWolt").href = woltHref;
+  document.getElementById("dockWolt").href = woltHref;
   document.getElementById("modalWolt").href = woltHref;
 
   renderMenu();
